@@ -1,0 +1,10 @@
+{
+  "homepage": "https://willbyers1.github.io/Journey-Tracker",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
+}
